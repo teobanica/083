@@ -1,0 +1,11 @@
+{
+  "title": "Lost in liberation IV: Wishart and Meixner",
+  "description": "We use Arnold's cat map to construct all the free Meixner laws from one block-modified Wishart column. We study the random part of the variance and its relation to the free divisibility indicator. The preprint includes 72 pages, LaTeX source and companion Python programs.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "Banica, Teodor", "affiliation": "CY Cergy Paris Universit\u00e9", "orcid": "0000-0003-4680-0364"},
+    {"name": "Astra 6.3"}
+  ],
+  "keywords": ["free probability", "Wishart matrices", "free Meixner laws", "Arnold's cat map"]
+}
